@@ -9,7 +9,7 @@ with open("data.txt","r") as fp:
 
 
 st.markdown("\n")
-st.markdown("<center>"+f"你是第 {num} 个吊毛。大傻春！想干啥！" + "</center>", unsafe_allow_html=True)
+st.markdown("<center>"+f"你是第 {num} 个。大傻春！想干啥！" + "</center>", unsafe_allow_html=True)
 st.markdown("\n")
 
 
@@ -27,4 +27,5 @@ st.markdown("<center><span style='color: green;'>爱国 敬业 诚信 友善</sp
 
 with open("data.txt","w") as ff:
     ff.write(f"{num+1}")
+
 
